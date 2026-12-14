@@ -1,0 +1,9 @@
+# Activate with: -Dspring.profiles.active=postgres  (or the "DebuggingLab (Postgres)" run config)
+spring:
+  datasource:
+    url: jdbc:postgresql://localhost:5440/debuglab
+    username: debuglab
+    password: debuglab
+  jpa:
+    hibernate:
+      ddl-auto: update

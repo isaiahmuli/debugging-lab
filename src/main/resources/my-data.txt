@@ -1,0 +1,9 @@
+
+
+discountCode.getPercentOff() / 100 gives 0
+discountCode.getPercentOff() / 100.0 gives 0.1
+BigDecimal.valueOf(discountCode.getPercentOff()).movePointLeft(2) gives 0.10
+
+
+
+DiscountServiceTest. tenPercentOffTwoHundredIsTwenty and twentyFivePercentOffFourThousandIsOneThousand fail with expected 20.00 but was 0.00.

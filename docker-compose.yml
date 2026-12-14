@@ -1,0 +1,18 @@
+# Optional real database for the "postgres" profile.
+#   docker compose up -d      -> start
+#   docker compose down -v    -> stop AND wipe data (fresh seed on next app start)
+services:
+  debuglab-postgres:
+    image: postgres:16
+    container_name: debuglab-postgres
+    ports:
+      - "5440:5432"   # 5440 so it does not clash with other local Postgres containers
+    environment:
+      POSTGRES_DB: debuglab
+      POSTGRES_USER: debuglab
+      POSTGRES_PASSWORD: debuglab
+    volumes:
+      - debuglab-data:/var/lib/postgresql/data
+
+volumes:
+  debuglab-data:

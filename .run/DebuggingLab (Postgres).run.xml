@@ -1,0 +1,10 @@
+<component name="ProjectRunConfigurationManager">
+  <configuration default="false" name="DebuggingLab (Postgres)" type="Application" factoryName="Application">
+    <option name="MAIN_CLASS_NAME" value="com.training.debuglab.DebuggingLabApplication" />
+    <module name="debugging-lab.main" />
+    <option name="VM_PARAMETERS" value="-Dspring.profiles.active=postgres" />
+    <method v="2">
+      <option name="Make" enabled="true" />
+    </method>
+  </configuration>
+</component>
